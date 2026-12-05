@@ -1,15 +1,13 @@
 {
-  "regions": [
-    "icn1"
-  ],
-  "crons": [
-    {
-      "path": "/api/cron/follow-up",
-      "schedule": "30 3 * * *"
-    },
-    {
-      "path": "/api/cron/reminders",
-      "schedule": "30 3 * * *"
-    }
+  "redirects": [
+    { "source": "/admin/leads/:id", "destination": "https://innov-erp.vercel.app/crm/leads/:id", "permanent": false },
+    { "source": "/admin/leads", "destination": "https://innov-erp.vercel.app/crm/leads", "permanent": false },
+    { "source": "/admin/dashboard", "destination": "https://innov-erp.vercel.app/crm/dashboard", "permanent": false },
+    { "source": "/admin/meetings", "destination": "https://innov-erp.vercel.app/crm/meetings", "permanent": false },
+    { "source": "/admin/whatsapp", "destination": "https://innov-erp.vercel.app/crm/whatsapp", "permanent": false },
+    { "source": "/admin/whatsapp-templates", "destination": "https://innov-erp.vercel.app/crm/whatsapp-templates", "permanent": false },
+    { "source": "/admin/analytics", "destination": "https://innov-erp.vercel.app/crm/analytics", "permanent": false },
+    { "source": "/admin/settings", "destination": "https://innov-erp.vercel.app/crm/settings", "permanent": false },
+    { "source": "/((?!api/).*)", "destination": "https://innov-erp.vercel.app/", "permanent": false }
   ]
 }
