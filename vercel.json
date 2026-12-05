@@ -1,7 +1,14 @@
 {
+  "regions": [
+    "icn1"
+  ],
   "crons": [
     {
       "path": "/api/cron/follow-up",
+      "schedule": "30 3 * * *"
+    },
+    {
+      "path": "/api/cron/reminders",
       "schedule": "30 3 * * *"
     }
   ]
